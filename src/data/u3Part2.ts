@@ -1,0 +1,136 @@
+import { Question } from "../types/quiz";
+
+export const U3_PART_2: Question[] = [
+  {
+    id: "u3-q6",
+    unit: "u3",
+    number: 6,
+    stem: "A crítica de Hume à causalidade incide diretamente sobre o problema da indução — isto é, sobre a legitimidade de inferir previsões futuras com base em regularidades passadas, segundo o esquema (a → b). Considerando a argumentação humeana e seus desdobramentos na filosofia da ciência, julgue as proposições abaixo:",
+    statements: [
+      "I. Não envolve contradição lógica conceber que o curso da natureza se altere e que, ocorrendo (a), não se siga (b).",
+      "II. Por apoiar-se na repetição passada e não em demonstração lógica, a inferência indutiva situa-se no terreno da probabilidade, e não da necessidade demonstrativa.",
+      "III. Tentar justificar a indução alegando que ela sempre funcionou no passado incorre em circularidade, pois já pressupõe que o futuro se assemelhará ao passado.",
+      "IV. A repetição de mil casos idênticos altera a estrutura lógica dos fatos, transformando uma conjunção constante em demonstração matemática rigorosa.",
+      "V. O recurso ao hábito explica psicologicamente a formação de nossas expectativas, mas não supre a carência de uma justificação lógica definitiva para a indução científica.",
+    ],
+    promptAfter: "Estão corretas apenas:",
+    options: [
+      { letter: "a", text: "I, II e IV." },
+      { letter: "b", text: "I, II, III e V." },
+      { letter: "c", text: "II, III e IV." },
+      { letter: "d", text: "I, III e IV." },
+      { letter: "e", text: "I, II, III, IV e V." },
+    ],
+    correctLetters: ["b"],
+    simpleSummary: "Prever o futuro pelo passado (indução) é provável, não obrigatório na lógica: não é impossível a natureza mudar amanhã.",
+    explanation: [
+      "I, II, III e V (V): explicam que não há contradição lógica se a natureza mudar, a indução é provável, justificá-la pelo passado é circular e o hábito não dá prova lógica.",
+      "IV (F): repetir mil casos nunca transforma um fato empírico em demonstração matemática.",
+    ],
+    terms: [
+      { term: "Indução", meaning: "Prever o futuro ou criar regra geral a partir de casos já observados." },
+      { term: "Circularidade", meaning: "Usar como prova justamente aquilo que você ainda precisa provar." },
+    ],
+  },
+  {
+    id: "u3-q7",
+    unit: "u3",
+    number: 7,
+    stem: "No debate contemporâneo retomado a partir de Hume sobre a prática científica, costuma-se observar que cientistas continuam a formular previsões eficazes mesmo sem resolver o impasse filosófico da indução. Contudo, do ponto de vista epistemológico, a produção de conhecimento científico não ocorre à revelia de sua própria justificação. Isso significa que:",
+    options: [
+      { letter: "a", text: "o êxito prático imediato das previsões elimina completamente qualquer problema quanto ao fundamento lógico da indução." },
+      { letter: "b", text: "a ciência deve ser abandonada como ilusão, já que não possui demonstrações dedutivas absolutas para os fatos naturais." },
+      { letter: "c", text: "embora o hábito e a regularidade empírica sustentem a prática cotidiana e científica, persiste a questão crítica sobre o estatuto justificatório das inferências indutivas." },
+      { letter: "d", text: "a indução converte-se em dedução lógica sempre que o número de experimentos ultrapassa um limite estatístico elevado." },
+      { letter: "e", text: "o problema da indução restringe-se à filosofia antiga, não afetando as ciências experimentais modernas." },
+    ],
+    correctLetters: ["c"],
+    simpleSummary: "A ciência funciona muito bem na prática, mas o problema filosófico de justificar logicamente a indução continua aberto.",
+    explanation: [
+      "c (certa): reconhece o sucesso prático guiado pelo hábito, sem apagar a pergunta crítica sobre a justificação lógica.",
+      "a e d: ignoram que êxito prático ou muitos testes não viram dedução lógica.",
+      "b e e: exageros falsos (não manda abandonar a ciência nem pertence só à filosofia antiga).",
+    ],
+    terms: [
+      { term: "À revelia de", meaning: "Sem levar em conta; por fora de." },
+      { term: "Estatuto justificatório", meaning: "O nível de prova ou fundamento lógico que algo possui." },
+    ],
+  },
+  {
+    id: "u3-q8",
+    unit: "u3",
+    number: 8,
+    stem: "Embora desmonte a pretensão racionalista de encontrar necessidade lógica nas relações causais empíricas, Hume não propõe uma paralisia cética que impeça os seres humanos de agir no mundo. Pelo contrário, reconhece um princípio natural que orienta nossa conduta e torna possível a vida prática. Tal princípio é:",
+    options: [
+      { letter: "a", text: "a dúvida hiperbólica permanente, que suspende toda decisão até a obtenção de certeza absoluta." },
+      { letter: "b", text: "a intuição intelectual pura de ideias inatas inscritas na alma desde o nascimento." },
+      { letter: "c", text: "o costume ou hábito, que atua como guia prático da vida humana ao gerar expectativas úteis a partir da experiência repetida." },
+      { letter: "d", text: "a autoridade da tradição filosófica, capaz de substituir a observação empírica nos assuntos cotidianos." },
+      { letter: "e", text: "a demonstração a priori de que as leis físicas jamais poderão sofrer qualquer variação." },
+    ],
+    correctLetters: ["c"],
+    simpleSummary: "Mesmo sem certeza lógica absoluta, o hábito (costume) funciona como o guia natural que nos permite agir e prever no dia a dia.",
+    explanation: [
+      "c (certa): o costume ou hábito é o grande guia prático da vida humana em Hume.",
+      "a, b, d e e: são posições racionalistas, autoritárias ou céticas extremas que Hume rejeita.",
+    ],
+    terms: [
+      { term: "Paralisia cética", meaning: "Ficar travado sem agir por duvidar de tudo." },
+      { term: "Costume / Hábito", meaning: "Tendência criada pela repetição de esperar que o próximo evento aconteça." },
+    ],
+  },
+  {
+    id: "u3-q9",
+    unit: "u3",
+    number: 9,
+    stem: "Confrontando a abordagem de René Descartes e a de David Hume quanto à certeza e à causalidade, assinale a alternativa que traduz corretamente a divergência fundamental entre os dois pensadores:",
+    options: [
+      { letter: "a", text: "ambos sustentam que toda relação de causa e efeito nos fenômenos físicos é demonstrável a priori pela razão pura." },
+      { letter: "b", text: "Descartes busca fundar o conhecimento seguro em certezas racionais garantidas pela veracidade divina, enquanto Hume reduz a causalidade empírica à conjunção constante acompanhada do hábito." },
+      { letter: "c", text: "Hume adota o método do gênio maligno para provar a existência de forças causais invisíveis na matéria." },
+      { letter: "d", text: "Descartes nega qualquer papel à razão na busca da verdade, reduzindo todo saber ao costume da imaginação." },
+      { letter: "e", text: "ambos concordam que a ideia de conexão necessária provém diretamente da visão dos objetos externos em um único caso." },
+    ],
+    correctLetters: ["b"],
+    simpleSummary: "Descartes apoia a certeza na razão e em Deus veraz; Hume explica a causalidade pela repetição observada + hábito.",
+    explanation: [
+      "b (certa): resume com precisão o contraste entre Descartes (razão + veracidade divina) e Hume (conjunção constante + hábito).",
+      "a, c, d e e trocam os autores ou inventam teses opostas às deles.",
+    ],
+    terms: [
+      { term: "Veracidade divina", meaning: "Garantia em Descartes de que Deus, sendo perfeito, não nos engana." },
+      { term: "Divergência", meaning: "Diferença, ponto em que os dois discordam." },
+    ],
+  },
+  {
+    id: "u3-q10",
+    unit: "u3",
+    number: 10,
+    stem: "À luz da Seção 7 das Investigações sobre o Entendimento Humano e da crítica humeana à causalidade e à indução, julgue as proposições abaixo em (V) verdadeiro ou (F) falso e assinale a sequência correta:",
+    statements: [
+      "( ) Para Hume, nos fatos da natureza observamos eventos conjungidos com frequência, mas nunca conectados por um vínculo necessário visível.",
+      "( ) A impressão de que deriva a ideia de conexão necessária não provém dos objetos externos, mas de uma determinação interna da mente gerada pelo costume.",
+      "( ) Como não há contradição lógica em supor que o futuro divirja do passado, as previsões causais pertencem ao domínio da probabilidade, e não da certeza demonstrativa.",
+      "( ) Hume conclui que, por carecer de prova lógica definitiva, o hábito deve ser rejeitado como guia da conduta humana na vida prática.",
+    ],
+    options: [
+      { letter: "a", text: "V, V, V, F" },
+      { letter: "b", text: "V, F, V, F" },
+      { letter: "c", text: "F, V, V, F" },
+      { letter: "d", text: "V, V, F, V" },
+      { letter: "e", text: "V, F, F, V" },
+    ],
+    correctLetters: ["a"],
+    simpleSummary: "Vemos eventos juntos sem fio visível (V); o elo vem do costume na mente (V); previsões são prováveis (V); o hábito NÃO é rejeitado na vida prática (F).",
+    explanation: [
+      "1 (V): vemos eventos conjungidos, nunca conectados de modo necessário.",
+      "2 (V): a impressão de conexão vem de dentro da mente pelo costume.",
+      "3 (V): o futuro pode divergir sem contradição lógica — logo, é probabilidade.",
+      "4 (F): Hume NÃO manda rejeitar o hábito; ele é o guia da vida prática.",
+    ],
+    terms: [
+      { term: "Conjungidos", meaning: "Acontecendo juntos repetidamente na observação." },
+      { term: "Divirja", meaning: "Seja diferente; mude de rumo." },
+    ],
+  },
+];

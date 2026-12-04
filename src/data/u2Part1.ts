@@ -1,0 +1,127 @@
+import { Question } from "../types/quiz";
+
+export const U2_PART_1: Question[] = [
+  {
+    id: "u2-q1",
+    unit: "u2",
+    number: 1,
+    stem: "Ao dar início ao seu percurso filosófico, Descartes rememora que, em incontáveis circunstâncias, tanto os sentidos, com suas aparências enganosas, quanto o próprio juízo, com suas precipitações, o induziram a acolher como verdadeiro o que não passava de erro. Advertido de que a prudência recomenda não confiar inteiramente em quem já nos enganou uma vez, e persuadido de que edifício algum se sustenta sobre fundamentos vacilantes, ele fixa como exigência metodológica primeira e irrenunciável:",
+    options: [
+      { letter: "a", text: "desfazer-se de uma vez por todas, sem retorno possível, de tudo quanto outrora julgara saber, como quem destrói para nunca reconstruir." },
+      { letter: "b", text: "empreender o exame de tudo o que fora recebido como certo, suspendendo-lhe o assentimento e submetendo-o, sem exceção, ao crivo da dúvida." },
+      { letter: "c", text: "render-se ao testemunho imediato dos sentidos, tomando por medida da verdade aquilo que primeiro e espontaneamente se oferece à percepção." },
+      { letter: "d", text: "resguardar da suspeita as verdades sancionadas pela autoridade e pela tradição, acatando-as como patrimônio indiscutível." },
+      { letter: "e", text: "circunscrever de antemão toda a indagação ao terreno seguro das matemáticas, único imune à incerteza." },
+    ],
+    correctLetters: ["b"],
+    simpleSummary: "Descartes coloca tudo o que aprendeu em pausa para testar pelo crivo da dúvida, buscando uma base firme.",
+    explanation: [
+      "b (certa): suspender o assentimento e examinar tudo pela dúvida metódica.",
+      "a: erra ao dizer 'para nunca reconstruir' — a dúvida é provisória.",
+      "c, d e e: aceitam sentidos, tradição ou matemática sem exame.",
+    ],
+    terms: [
+      { term: "Assentimento", meaning: "Concordar ou aceitar algo como verdadeiro." },
+      { term: "Crivo da dúvida", meaning: "Peneira crítica para separar o duvidoso do seguro." },
+      { term: "Irrenunciável", meaning: "Algo de que não se pode abrir mão." },
+    ],
+  },
+  {
+    id: "u2-q2",
+    unit: "u2",
+    number: 2,
+    stem: "Longe de operar de maneira brusca e indistinta, a dúvida cartesiana progride por graus, corroendo sucessivamente as certezas conforme ascende do sensível ao inteligível. Vencida a desconfiança quanto aos sentidos e superada a indistinção entre sonho e vigília, resta ainda um reduto que parece resistir: as verdades matemáticas, tão evidentes que dois e três somados perfazem cinco ainda que se durma ou se vele. Aquilo que, no limite, autoriza estender a dúvida até mesmo a essas proposições é:",
+    options: [
+      { letter: "a", text: "a instabilidade das impressões sensíveis, que variam conforme as disposições do corpo e as circunstâncias da percepção." },
+      { letter: "b", text: "a natureza divisível e extensa dos corpos, incapaz de oferecer objeto verdadeiramente permanente ao entendimento." },
+      { letter: "c", text: "a dificuldade de figurar com nitidez, na imaginação, as formas e proporções das entidades geométricas." },
+      { letter: "d", text: "a inexistência, até então, de qualquer regra que assegure com firmeza quando uma percepção é clara e distinta." },
+      { letter: "e", text: "a suposição de um Deus onipotente que, longe de ser garantia da verdade, poderia ter-me feito de tal modo que eu me enganasse mesmo naquilo que se afigura sumamente evidente." },
+    ],
+    correctLetters: ["e"],
+    simpleSummary: "Até 2+3=5 sobrevive aos sonhos; para duvidar disso também, Descartes supõe um Deus onipotente que o faria errar até no óbvio.",
+    explanation: [
+      "e (certa): a hipótese do Deus onipotente enganador estende a dúvida até às verdades matemáticas.",
+      "a, b e c: referem-se ao mundo dos corpos/sentidos, degrau já superado antes.",
+      "d: a regra da clareza ainda não é o que autoriza a dúvida hiperbólica sobre a matemática.",
+    ],
+    terms: [
+      { term: "Vigília", meaning: "Estar acordado (oposto de sonho)." },
+      { term: "Onipotente", meaning: "Que tem todo o poder." },
+      { term: "Sumamente evidente", meaning: "O que parece absolutamente claro à razão." },
+    ],
+  },
+  {
+    id: "u2-q3",
+    unit: "u2",
+    number: 3,
+    stem: "Não se contentando com os motivos ordinários de suspensão do juízo, que poderiam ser esquecidos ou negligenciados no correr da meditação, Descartes concebe um artifício extremo: supõe não um Deus bom, mas um gênio maligno, sumamente poderoso e ardiloso, empenhado com toda a sua indústria em ludibriá-lo de contínuo. Corretamente entendida, a função que tal suposição desempenha no interior do método consiste em:",
+    options: [
+      { letter: "a", text: "levar a dúvida ao seu ápice, mantendo-a firme e deliberada contra todo saber, de sorte que nada que possa ser posto em questão escape ao exame." },
+      { letter: "b", text: "firmar, ao cabo da argumentação, a existência real e efetiva de um ser dedicado a enganar o espírito humano." },
+      { letter: "c", text: "devolver desde logo ao sujeito a confiança nos sentidos e a segurança quanto à realidade do mundo circundante." },
+      { letter: "d", text: "fazer irromper de imediato, por via direta, a certeza da existência daquele que, duvidando, pensa." },
+      { letter: "e", text: "assentar antecipadamente, como ponto de partida, a objetividade das verdades científicas e matemáticas." },
+    ],
+    correctLetters: ["a"],
+    simpleSummary: "O gênio maligno é só um artifício de método para empurrar a dúvida ao máximo e não deixar nada passar sem teste.",
+    explanation: [
+      "a (certa): levar a dúvida ao ápice de forma deliberada contra tudo que possa ser questionado.",
+      "b: Descartes não prova que o gênio maligno existe de verdade.",
+      "c, d e e: o gênio não devolve confiança imediata nem funda ainda ciência ou cogito sozinho.",
+    ],
+    terms: [
+      { term: "Artifício", meaning: "Recurso inventado de propósito para ajudar no método." },
+      { term: "Ludibriar", meaning: "Enganar, iludir." },
+      { term: "Ápice", meaning: "O ponto mais alto / limite máximo." },
+    ],
+  },
+  {
+    id: "u2-q4",
+    unit: "u2",
+    number: 4,
+    stem: "Percorrido o caminho da dúvida em toda a sua radicalidade, Descartes advertirá que, por mais que o gênio maligno o engane, há algo que nenhum engano pode subtrair: é preciso que ele exista para ser enganado, e é preciso que pense para duvidar. Do enlace necessário entre o ato de duvidar, o pensar e o existir — de sorte que quem pensa não pode, no mesmo instante, não ser — resulta:",
+    options: [
+      { letter: "a", text: "a certeza inabalável de que o mundo exterior existe tal como se apresenta aos sentidos." },
+      { letter: "b", text: "a prova, desde logo consumada, da existência de um Deus veraz e sumamente bom." },
+      { letter: "c", text: "a conquista da primeira verdade, firme e indubitável entre todas: duvido, penso, existo." },
+      { letter: "d", text: "a demonstração da real distinção entre a alma pensante e o corpo extenso." },
+      { letter: "e", text: "a evidência de que os sentidos, afinal, jamais nos conduzem ao erro." },
+    ],
+    correctLetters: ["c"],
+    simpleSummary: "Mesmo se tudo for engano, para ser enganado eu preciso estar pensando — logo, eu existo (cogito).",
+    explanation: [
+      "c (certa): a primeira verdade indubitável — duvido, penso, existo.",
+      "a e e: o mundo exterior e os sentidos ainda não foram recuperados nesse passo.",
+      "b e d: a prova de Deus e a distinção alma-corpo vêm só em meditações seguintes.",
+    ],
+    terms: [
+      { term: "Indubitável", meaning: "Impossível de ser posto em dúvida." },
+      { term: "Veraz", meaning: "Que sempre diz a verdade; incapaz de enganar." },
+    ],
+  },
+  {
+    id: "u2-q5",
+    unit: "u2",
+    number: 5,
+    stem: "Alcançada a primeira certeza, remanesce, contudo, a inquietação de que ela permaneça encerrada nos limites do próprio sujeito, sem alcançar o que quer que seja fora do pensamento. Para transpor esse cerco e conferir objetividade ao que sabe, Descartes examina, dentre suas ideias, a mais eminente de todas — a ideia de um ser infinito e perfeito —, indagando de sua causa. Desse exame, e das consequências que da veracidade divina se seguem, ele conclui que:",
+    options: [
+      { letter: "a", text: "a causa de uma ideia pode possuir menos realidade do que aquela que a própria ideia representa em seu efeito." },
+      { letter: "b", text: "a ideia de Deus provém, como todas as demais, do comércio dos sentidos com o mundo e do trabalho da imaginação." },
+      { letter: "c", text: "a existência de Deus em nada concorre para o assentamento e a legitimação do conhecimento humano." },
+      { letter: "d", text: "a causa da ideia de infinito há de conter tanta realidade quanto o efeito reclama, de modo que, existindo Deus e não podendo enganar, a certeza subjetiva adquire alcance objetivo." },
+      { letter: "e", text: "a dúvida hiperbólica persiste irredutível, sem que a demonstração da existência divina lhe abrande a força." },
+    ],
+    correctLetters: ["d"],
+    simpleSummary: "Eu (finito) não poderia inventar a ideia de um ser infinito; logo Deus existe, não engana e garante validade objetiva ao que penso com clareza.",
+    explanation: [
+      "d (certa): a causa do infinito exige realidade infinita; Deus existe, não engana e legitima o conhecimento objetivo.",
+      "a: inverte o princípio causal cartesiano (a causa precisa ter pelo menos tanta realidade quanto o efeito).",
+      "b, c e e: negam a origem racional de Deus ou sua função de garantia do saber.",
+    ],
+    terms: [
+      { term: "Alcance objetivo", meaning: "Valer para além da minha cabeça, correspondendo à realidade." },
+      { term: "Veracidade divina", meaning: "Fato de Deus ser perfeito e, por isso, não enganar." },
+    ],
+  },
+];

@@ -1,0 +1,106 @@
+import { Question } from "../types/quiz";
+
+export const U1_PART_2: Question[] = [
+  {
+    id: "u1-q4",
+    unit: "u1",
+    number: 4,
+    stem: "Nos trechos em que Sócrates volta a examinar a possibilidade da opinião falsa, a dificuldade não consiste apenas em explicar psicologicamente como alguém \"troca\" um conteúdo por outro, mas em evitar que a própria estrutura do erro exija, ao mesmo tempo, referência cognitiva ao objeto e ausência dessa mesma referência. Considerando essa tensão, assinale a alternativa que melhor exprime o impasse explorado no diálogo.",
+    options: [
+      { letter: "A", text: "O erro torna-se inteligível quando se admite que a alma possui simultaneamente saber atual e ignorância atual do mesmo objeto, desde que sob nomes diversos." },
+      { letter: "B", text: "O juízo falso é recusado porque toda referência a um objeto já envolve conhecimento adequado desse objeto, o que elimina por definição a possibilidade do engano." },
+      { letter: "C", text: "A dificuldade surge porque, para pensar falsamente algo, o sujeito parece precisar apreender de algum modo aquilo sobre o que se engana, sem que isso autorize dizer que o conhece propriamente." },
+      { letter: "D", text: "O problema se resolve ao distinguir conhecimento sensível de conhecimento intelectual, pois a opinião falsa pertence exclusivamente ao primeiro." },
+      { letter: "E", text: "O texto conclui que a falsidade não pertence ao juízo, mas apenas à linguagem, razão pela qual o pensamento em si permanece infalível." },
+    ],
+    correctLetters: ["C"],
+    simpleSummary: "Para errar sobre algo, sua mente precisa apontar para essa coisa de algum modo — mas sem conhecê-la de verdade.",
+    explanation: [
+      "C (certa): traduz exatamente o nó — apreender de algum modo sem conhecer propriamente.",
+      "A e B: uma mistura termos e a outra nega que o erro exista.",
+      "D e E: reduzem o erro só aos sentidos ou só às palavras.",
+    ],
+    terms: [
+      { term: "Referência cognitiva", meaning: "A mente apontar/alcançar aquilo sobre o que está pensando." },
+      { term: "Apreender", meaning: "Captar ou 'pegar' algo na mente." },
+      { term: "Infalível", meaning: "Que nunca erra." },
+    ],
+  },
+  {
+    id: "u1-q5",
+    unit: "u1",
+    number: 5,
+    stem: "Quando o diálogo abandona a identificação simples entre conhecimento e opinião verdadeira, o exemplo dos tribunais não funciona como objeção sociológica ao discurso retórico, mas como teste conceitual da suficiência da verdade do juízo. A força da objeção reside sobretudo em mostrar que:",
+    options: [
+      { letter: "A", text: "A correção factual de uma crença basta para elevá-la ao nível de ciência, contanto que derive de testemunho verossímil." },
+      { letter: "B", text: "A persuasão judicial é incapaz de produzir opinião verdadeira, já que opera apenas com aparências e probabilidades." },
+      { letter: "C", text: "A verdade de uma opinião, considerada isoladamente do modo de sua constituição, não oferece critério bastante para distinguir saber de acerto heteronomamente produzido." },
+      { letter: "D", text: "Todo conhecimento depende, em última instância, de autoridade externa, já que ninguém presencia diretamente todos os fatos relevantes." },
+      { letter: "E", text: "A diferença entre conhecimento e opinião verdadeira só aparece em matérias contingentes, não em assuntos necessários." },
+    ],
+    correctLetters: ["C"],
+    simpleSummary: "Um advogado convence juízes que não viram o crime; mesmo que acertem a sentença, acertaram por lábia externa, não porque sabiam.",
+    explanation: [
+      "C (certa): olhar só se a frase está certa não separa saber real de um acerto produzido por persuasão de outro.",
+      "A: defende justamente a tese que Sócrates derruba.",
+      "B: erra porque os juízes podem sim chegar à opinião verdadeira no exemplo.",
+      "D e E: fogem do ponto do argumento.",
+    ],
+    terms: [
+      { term: "Heteronomamente", meaning: "Produzido por outro de fora (persuasão), não por saber próprio." },
+      { term: "Suficiência da verdade", meaning: "Testar se estar certo já basta para virar conhecimento." },
+      { term: "Verossímil", meaning: "Aquilo que parece verdadeiro." },
+    ],
+  },
+  {
+    id: "u1-q6",
+    unit: "u1",
+    number: 6,
+    stem: "No chamado \"sonho\" retomado por Sócrates, os elementos são apresentados como nomeáveis, porém não explicáveis, ao passo que os compostos admitiriam explicação. A crítica subsequente, entretanto, não recai apenas sobre a insuficiência terminológica dessa distinção, mas sobre a coerência do modelo enquanto teoria do conhecimento. Assinale a alternativa incorreta.",
+    options: [
+      { letter: "A", text: "Se os elementos forem radicalmente inexplicáveis, o acesso cognitivo aos compostos se fragiliza, na medida em que estes dependem daqueles." },
+      { letter: "B", text: "A analogia com letras e sílabas permite testar se a cognoscibilidade do composto pode permanecer intacta mesmo quando seus componentes são declarados incognoscíveis." },
+      { letter: "C", text: "A tese dos elementos e compostos procura preservar a explicabilidade do todo sem comprometer a opacidade das partes mínimas." },
+      { letter: "D", text: "O exame socrático leva a aceitar sem reservas que a unidade do composto elimina a necessidade de conhecer seus elementos para conhecê-lo propriamente." },
+      { letter: "E", text: "A objeção põe em questão a própria distribuição assimétrica entre o que pode apenas ser nomeado e o que pode ser racionalmente explicitado." },
+    ],
+    correctLetters: ["D"],
+    simpleSummary: "Se as peças simples (letras) não têm explicação, juntá-las não garante conhecimento verdadeiro do todo (sílaba).",
+    explanation: [
+      "Pede a INCORRETA (a falsa sobre a crítica de Sócrates).",
+      "D (INCORRETA): Sócrates não aceita isso; ele justamente ataca a ideia de conhecer o composto sem conhecer os elementos.",
+      "A, B, C e E descrevem fielmente o teste crítico feito no diálogo.",
+    ],
+    terms: [
+      { term: "Opacidade", meaning: "Algo fechado que não dá para explicar por dentro (só tem nome)." },
+      { term: "Cognoscibilidade", meaning: "Capacidade de algo poder ser conhecido." },
+      { term: "Assimétrica", meaning: "Desigual entre um lado e outro (partes sem explicação vs. todo explicado)." },
+    ],
+  },
+  {
+    id: "u1-q7",
+    unit: "u1",
+    number: 7,
+    stem: "No resumo das Meditações, a dúvida metódica é descrita como útil não porque suspenda indefinidamente toda pretensão de verdade, mas porque desarticula a confiança espontânea nos sentidos e obriga o espírito a procurar um fundamento imune à precipitação. O alcance filosófico dessa formulação consiste em que a dúvida:",
+    options: [
+      { letter: "A", text: "Vale como demonstração de que a realidade sensível é ilusória em sentido absoluto e irreversível." },
+      { letter: "B", text: "Tem função instrumental, uma vez que radicaliza provisoriamente a suspensão do assentimento para tornar possível a descoberta de uma certeza primeira." },
+      { letter: "C", text: "Se limita a corrigir os casos em que os sentidos enganam de fato, sem afetar as crenças matemáticas ou metafísicas." },
+      { letter: "D", text: "Substitui o problema do conhecimento pelo problema moral do autocontrole das paixões." },
+      { letter: "E", text: "Conduz diretamente à prova da existência de Deus, independentemente do exame do cogito." },
+    ],
+    correctLetters: ["B"],
+    simpleSummary: "A dúvida cartesiana não é para sempre: é só uma ferramenta temporária para achar uma certeza firme.",
+    explanation: [
+      "B (certa): função instrumental (ferramenta) e provisória (temporária) para achar a primeira certeza.",
+      "A: erra ao falar em ilusão irreversível.",
+      "C: a dúvida atinge também a matemática.",
+      "D e E: fogem da ordem do método (antes de Deus vem o cogito).",
+    ],
+    terms: [
+      { term: "Instrumental", meaning: "Usada só como ferramenta para atingir outro objetivo." },
+      { term: "Suspensão do assentimento", meaning: "Colocar uma ideia em pausa antes de aceitá-la como verdade." },
+      { term: "Cogito", meaning: "A primeira certeza de Descartes: 'penso, logo existo'." },
+    ],
+  },
+];
